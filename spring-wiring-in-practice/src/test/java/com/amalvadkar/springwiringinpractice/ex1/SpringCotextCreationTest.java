@@ -1,10 +1,8 @@
-package com.amalvadkar.springwiringinpractice;
+package com.amalvadkar.springwiringinpractice.ex1;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
-import org.springframework.context.annotation.Bean;
-import org.springframework.context.annotation.Configuration;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
@@ -21,12 +19,3 @@ class SpringCotextCreationTest {
 
 }
 
-@Configuration
-class AppConfig {
-
-    @Bean
-    public String name(){
-        return "xyz";
-    }
-
-}
